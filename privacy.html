@@ -19,7 +19,7 @@
 <body>
 <div class="wrap">
   <h1>Privacy Policy</h1>
-  <p class="meta">GeoPilot · Last updated: 8 December 2026</p>
+  <p class="meta">GeoPilot · Last updated: 9 December 2026</p>
 
   <p>GeoPilot ("the app") is a location simulation tool that runs on your own iPhone. This policy explains what information the app handles. In short: <strong>we do not collect, store, or share your personal data.</strong></p>
 
@@ -28,12 +28,13 @@
     <li><strong>Location.</strong> With your permission, the app reads your real location to show it on the map, and uses background location so a simulated location stays active while you use other apps. Location data stays on your device and is never sent to us.</li>
     <li><strong>Pairing file.</strong> A pairing file you provide is stored in the app's private storage and is used only to connect to developer services on your own device.</li>
     <li><strong>Favorites and settings.</strong> Saved places, preferences and your licence key are stored locally on your device.</li>
-    <li><strong>Device ID.</strong> The app creates a random identifier stored in your device's keychain. It is shown to you so a licence can be issued for your device. It is not linked to your identity and is not sent anywhere by the app.</li>
+    <li><strong>Device ID.</strong> The app creates a random identifier stored in your device's keychain. When you activate a licence, the app sends this identifier and your licence key to our licence server, which links the licence to your device. It is not linked to any other information on your device.</li>
   </ul>
 
   <h2>Network connections</h2>
   <ul>
     <li>Connections to <code>10.7.0.1</code> go to your own device through a local loopback VPN; they do not leave your iPhone.</li>
+    <li>Licence activation: when you activate, and about every few days afterwards, the app sends your licence key and device ID to our licence server to confirm the licence. Your location is never sent.</li>
     <li>The app downloads Apple's developer disk image from a public GitHub repository. GitHub may log standard request information (such as IP address) under its own privacy policy.</li>
     <li>Apple's map and place search services are provided by Apple under Apple's privacy policy.</li>
   </ul>
@@ -41,12 +42,12 @@
   <h2>What we do not do</h2>
   <ul>
     <li>No analytics, advertising or tracking SDKs.</li>
-    <li>No accounts, and no collection of names, email addresses or contacts.</li>
+    <li>No accounts in the app, and no collection of names or contacts.</li>
     <li>No sale or sharing of data with third parties.</li>
   </ul>
 
   <h2>Purchases</h2>
-  <p>If you buy a licence through our website, the payment provider processes your payment and contact details under its own privacy policy. We receive only what is needed to deliver your licence.</p>
+  <p>If you buy a licence through our website, Stripe processes your payment under its own privacy policy; we never see your card details. We keep your email address, the plan you bought, your licence key, the device ID it is activated on and the activation dates, so we can deliver, restore and transfer your licence and handle refunds. Licence emails are sent through our email provider. We keep these records while your licence is in use and as long as needed for accounting. To have them deleted, email us.</p>
 
   <h2>Children</h2>
   <p>The app is not directed at children under 13.</p>
@@ -63,11 +64,11 @@
   <p>GeoPilot 是在你自己的 iPhone 上運作的位置模擬工具。<strong>我們不收集、不儲存、也不分享你的個人資料。</strong></p>
   <ul>
     <li>位置資料只在你的手機上使用，用於顯示地圖及在背景保持模擬位置，不會傳送給我們。</li>
-    <li>配對檔、收藏地點、設定和 License 只儲存在你的手機。</li>
-    <li>裝置 ID 是隨機產生的識別碼，只用來簽發 License，與你的身份無關。</li>
-    <li>App 只連接你手機本身（10.7.0.1），並從 GitHub 公開鏡像下載 Apple 的開發者磁碟映像。</li>
+    <li>配對檔、收藏地點和設定只儲存在你的手機。</li>
+    <li>裝置 ID 是隨機產生的識別碼。啟用 License 時，App 會把裝置 ID 和 License 碼傳送到我們的 License 伺服器作綁定，之後每隔數日確認一次。位置資料從不傳送。</li>
+    <li>App 連接你手機本身（10.7.0.1）、從 GitHub 公開鏡像下載 Apple 的開發者磁碟映像，以及在啟用時連接 GeoPilot License 伺服器。</li>
     <li>沒有分析、廣告或追蹤工具，不設帳戶，不會出售或分享資料。</li>
-    <li>如經網站購買 License，付款資料由付款平台按其私隱政策處理。</li>
+    <li>經網站購買時，付款由 Stripe 處理，我們不會看到你的信用卡資料。我們會保存你的電郵、方案、License 碼、綁定的裝置 ID 及啟用日期，用作發送、取回、轉移 License 及處理退款。如需刪除，請電郵聯絡我們。</li>
   </ul>
   <p>查詢：<a href="mailto:kenyuen1019@gmail.com">kenyuen1019@gmail.com</a></p>
 </div>
